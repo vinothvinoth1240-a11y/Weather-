@@ -1,0 +1,5 @@
+{
+  "name": "SkyGlass Weather",
+  "description": "A premium, glassmorphic weather application featuring real-time data from Open-Meteo with smooth animations and responsive design.",
+  "requestFramePermissions": []
+}
